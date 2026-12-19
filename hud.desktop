@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=HUD Widget
+Exec=/home/slava/proga dla rab stola/hud
+X-GNOME-Autostart-enabled=true
